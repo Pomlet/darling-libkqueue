@@ -78,6 +78,7 @@ else()
 		src/linux/proc.c
 		src/linux/machport.c
 		src/linux/fs.c
+		src/linux/memorystatus.c
 		src/common/*.h
 		src/common/filter.c
 		src/common/knote.c
