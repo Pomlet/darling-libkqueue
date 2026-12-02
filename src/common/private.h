@@ -86,7 +86,7 @@ struct eventfd {
 #define KNFL_DEFER_DELETE    (0x04)  /* Defer deletion until re-enabled */
 #define KNFL_KNOTE_DELETED   (0x10)  /* The knote object is no longer valid */
 
-/* Darwin declares this filter only under PRIVATE. */
+/*: Darwin declares this filter only under PRIVATE. */
 #ifndef EVFILT_MEMORYSTATUS
 #define EVFILT_MEMORYSTATUS (-14)
 #endif
